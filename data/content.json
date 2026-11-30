@@ -120,10 +120,8 @@
         "fr": "Transport optimal, traitement d’images et problèmes inverses."
       },
       "portrait": {
-        "src": "/assets/images/people/julie-delon.webp",
-        "sourceUrl": "https://www.ens.psl.eu/actualites/je-suis-persuadee-qu-fait-de-la-meilleure-science-lorsqu-ne-vient-pas-tous-du-meme-moule",
-        "position": "53% 35%",
-        "credit": "© Julien Campet / DMA ENS–PSL"
+        "src": "/assets/images/people/julie-delon-polaroid.webp",
+        "format": "polaroid"
       }
     },
     {
@@ -207,9 +205,8 @@
         "fr": "Probabilités et théorie de l’information pour l’apprentissage automatique et l’apprentissage par renforcement."
       },
       "portrait": {
-        "src": "/assets/images/people/yann-ollivier.webp",
-        "sourceUrl": "https://www.yann-ollivier.org/",
-        "position": "50% 35%"
+        "src": "/assets/images/people/yann-ollivier-polaroid.webp",
+        "format": "polaroid"
       }
     },
     {
@@ -232,9 +229,8 @@
         "fr": "Équité, robustesse et confidentialité en apprentissage statistique ; tests non paramétriques."
       },
       "portrait": {
-        "src": "/assets/images/people/nicolas-schreuder.webp",
-        "sourceUrl": "https://github.com/CSDUlm/csdulm.github.io/pull/1/files",
-        "position": "50% 35%"
+        "src": "/assets/images/people/nicolas-schreuder-polaroid.webp",
+        "format": "polaroid"
       }
     },
     {

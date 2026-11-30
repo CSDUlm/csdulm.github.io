@@ -4,6 +4,8 @@ Verified on 10 October 2026; Eddie Aamari, Amaury Hayat and Eric Vanden-Eijnden 
 
 The original gallery portraits were converted to WebP at up to 600 pixels per side. The eleven supplied Polaroids were straightened and cropped around the full print, then exported as 576 × 900 WebP images. The gallery shows each full Polaroid frame and links to sources and photographer credits where available.
 
+The gallery frames the original photographs of Giulio Biroli, Amaury Hayat, Eric Vanden-Eijnden and Irène Waldspurger with a [shared instant-film border](../assets/images/people/instant-film-frame.webp). ImageGen created the empty border from the supplied scan of Yann Ollivier’s print. The site softens the existing photographs and marks them as Polaroid-style edits next to their source credits. The display adaptation of Irène Waldspurger’s portrait retains its CC BY-SA 2.0 Germany license.
+
 ## Rights and provenance
 
 Only the Irène Waldspurger portrait has an explicit open license identified in its source. The other photographs came from institutional pages, the researchers' own websites or direct submissions. The repository's software license does not cover these portraits. Photo-specific permission and authorship that the sources do not state are recorded as unknown.
@@ -24,7 +26,7 @@ Only the Irène Waldspurger portrait has an explicit open license identified in 
 | Gabriel Peyré | `assets/images/people/gabriel-peyre-polaroid.webp` | Polaroid supplied by the site maintainer, 23 November 2026 | Photographer and reuse license unspecified. |
 | Nicolas Schreuder | `assets/images/people/nicolas-schreuder-polaroid.webp` | Polaroid supplied by the site maintainer, 30 November 2026 | Photographer and reuse license unspecified. |
 | Eric Vanden-Eijnden | `assets/images/people/eric-vanden-eijnden.webp` | [Simons Foundation researcher profile](https://www.simonsfoundation.org/people/eric-vanden-eijnden/) | Photographer and photo-specific reuse license not stated. No open license inferred. |
-| Irène Waldspurger | `assets/images/people/irene-waldspurger.webp` | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Waldspurger_Oberwolfach_2015.jpg), from [MFO photo collection](https://opc.mfo.de/detail?photo_id=20261) | **Katrin Schmid / Mathematisches Forschungsinstitut Oberwolfach, 2015; [CC BY-SA 2.0 Germany](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en)**. The local WebP conversion retains this license. CSS display crop and format conversion are the only changes. |
+| Irène Waldspurger | `assets/images/people/irene-waldspurger.webp` | [Wikimedia Commons file](https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Waldspurger_Oberwolfach_2015.jpg), from [MFO photo collection](https://opc.mfo.de/detail?photo_id=20261) | **Katrin Schmid / Mathematisches Forschungsinstitut Oberwolfach, 2015; [CC BY-SA 2.0 Germany](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en)**. The WebP conversion and the Polaroid-style display retain this license. The display crops, softens and frames the photograph. |
 
 ## Original image URLs
 

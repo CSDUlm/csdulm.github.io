@@ -96,6 +96,7 @@
       },
       "portrait": {
         "src": "/assets/images/people/giulio-biroli.webp",
+        "format": "polaroid-style",
         "sourceUrl": "https://www.phys.ens.psl.eu/en/annuaire/200/giulio-biroli",
         "position": "50% 35%"
       }
@@ -157,6 +158,7 @@
       },
       "portrait": {
         "src": "/assets/images/people/amaury-hayat.webp",
+        "format": "polaroid-style",
         "sourceUrl": "https://hi-paris.fr/core-researchers/amaury-hayat/",
         "position": "50% 35%"
       }
@@ -242,6 +244,7 @@
       },
       "portrait": {
         "src": "/assets/images/people/eric-vanden-eijnden.webp",
+        "format": "polaroid-style",
         "sourceUrl": "https://www.simonsfoundation.org/people/eric-vanden-eijnden/",
         "position": "50% 35%"
       }
@@ -255,6 +258,7 @@
       },
       "portrait": {
         "src": "/assets/images/people/irene-waldspurger.webp",
+        "format": "polaroid-style",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ir%C3%A8ne_Waldspurger_Oberwolfach_2015.jpg",
         "position": "40% 35%",
         "credit": "Katrin Schmid / MFO",

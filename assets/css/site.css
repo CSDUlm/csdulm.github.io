@@ -579,6 +579,36 @@ p {
 .person-portrait-polaroid img {
   object-fit: contain;
 }
+.person-portrait-polaroid-style {
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+}
+.person-print {
+  position: relative;
+  width: 80%;
+  aspect-ratio: 16 / 25;
+  background: #d6d3cf url("../images/people/instant-film-frame.webp") center / 100% 100% no-repeat;
+}
+.person-print-window {
+  position: absolute;
+  /* These insets follow the opening of instant-film-frame.webp. */
+  inset: 9.85% 9.37% 20.17% 9.77%;
+  overflow: hidden;
+  background: #a6a3a5;
+}
+.person-print-window img {
+  filter: saturate(.70) contrast(.83) brightness(.98) blur(.45px);
+  transform: scale(1.012);
+}
+.person-print-window::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 55% 43%, transparent 30%, #25274233 100%);
+  box-shadow: inset 0 1px 4px #1d1e304a;
+  pointer-events: none;
+}
 .person-info {
   padding-top: 18px;
 }

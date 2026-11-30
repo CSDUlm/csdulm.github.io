@@ -112,6 +112,7 @@ export const strings = {
       "Visiting researchers from France and abroad include:",
     galleryCount: "principal investigators",
     portraitSource: "Portrait source",
+    portraitTreatment: "Polaroid-style edit",
     seminarEyebrow: "Scientific activities",
     seminarTitle: "Seminars",
     seminarLead:
@@ -275,6 +276,7 @@ export const strings = {
       "Parmi les chercheurs invités de France et de l’étranger :",
     galleryCount: "responsables de recherche",
     portraitSource: "Source du portrait",
+    portraitTreatment: "Portrait façon Polaroid",
     seminarEyebrow: "Activités scientifiques",
     seminarTitle: "Séminaires",
     seminarLead:

@@ -118,15 +118,22 @@ function portraitCredit(p, lang) {
   const t = strings[lang],
     portrait = p.portrait;
   if (!safeURL(portrait.sourceUrl)) return "";
-  return `<div class="portrait-credit">${portrait.credit ? `<span>${e(portrait.credit)}</span>` : ""}<a aria-label="${e(`${t.portraitSource} · ${p.name}`)}" href="${e(safeURL(portrait.sourceUrl))}">${e(t.portraitSource)} ${arrow}</a>${safeURL(portrait.licenseUrl) ? ` · <a href="${e(safeURL(portrait.licenseUrl))}">${e(portrait.license)}</a>` : ""}</div>`;
+  const treatment = portrait.format === "polaroid-style" ? ` · ${e(t.portraitTreatment)}` : "";
+  return `<div class="portrait-credit">${portrait.credit ? `<span>${e(portrait.credit)}</span>` : ""}<a aria-label="${e(`${t.portraitSource} · ${p.name}`)}" href="${e(safeURL(portrait.sourceUrl))}">${e(t.portraitSource)} ${arrow}</a>${safeURL(portrait.licenseUrl) ? ` · <a href="${e(safeURL(portrait.licenseUrl))}">${e(portrait.license)}</a>` : ""}${treatment}</div>`;
 }
 function personCard(p, lang) {
   const t = strings[lang];
   const portrait = p.portrait;
-  const portraitClass = portrait.format === "polaroid"
-    ? "person-portrait person-portrait-polaroid"
-    : "person-portrait";
-  return `<article class="person-card"><a class="${portraitClass}" href="${e(safeURL(p.url))}" aria-label="${e(`${p.name} · ${t.profileLabel}`)}"><img src="${e(portrait.src)}" alt="${e(p.name)}" loading="lazy" decoding="async" width="480" height="600"${portrait.position ? ` style="object-position:${e(portrait.position)}"` : ""}></a><div class="person-info"><h3><a href="${e(safeURL(p.url))}">${e(p.name)}</a></h3>${p.research?.[lang] ? `<p class="person-research">${e(p.research[lang])}</p>` : ""}<div class="person-links">${ext(p.url, t.profileLabel, "", `${t.profileLabel} · ${p.name}`)}</div>${portraitCredit(p, lang)}</div></article>`;
+  const polaroidStyle = portrait.format === "polaroid-style";
+  const portraitClass = {
+    polaroid: " person-portrait-polaroid",
+    "polaroid-style": " person-portrait-polaroid-style",
+  }[portrait.format] ?? "";
+  const photo = `<img src="${e(portrait.src)}" alt="${e(p.name)}" loading="lazy" decoding="async" width="480" height="600"${portrait.position ? ` style="object-position:${e(portrait.position)}"` : ""}>`;
+  const print = polaroidStyle
+    ? `<span class="person-print"><span class="person-print-window">${photo}</span></span>`
+    : photo;
+  return `<article class="person-card"><a class="person-portrait${portraitClass}" href="${e(safeURL(p.url))}" aria-label="${e(`${p.name} · ${t.profileLabel}`)}">${print}</a><div class="person-info"><h3><a href="${e(safeURL(p.url))}">${e(p.name)}</a></h3>${p.research?.[lang] ? `<p class="person-research">${e(p.research[lang])}</p>` : ""}<div class="person-links">${ext(p.url, t.profileLabel, "", `${t.profileLabel} · ${p.name}`)}</div>${portraitCredit(p, lang)}</div></article>`;
 }
 function teams(lang, c) {
   const t = strings[lang];
